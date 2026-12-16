@@ -112,7 +112,7 @@ I'm open to technology partnerships, product collaboration, and meaningful proje
 - **Personal website:** [vinnikova.pages.dev](https://vinnikova.pages.dev/)
 - **Buyer Desk AI:** [buyerdesk.ru](https://buyerdesk.ru/)
 - **Telegram:** [@vinnikova_ai](https://t.me/vinnikova_ai)
-- **Email:** [vinnikova-ai@yandex.ru](mailto:vinnikova-ai@yandex.ru)
+- **Email:** [vinnikova@buyerdesk.ru](mailto:vinnikova@buyerdesk.ru)
 
 ---
 
