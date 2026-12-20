@@ -86,8 +86,17 @@ A commercial AI-powered SaaS platform designed for professional buyers and procu
 - **University of Helsinki / MinnaLearn** | [Elements of AI (2 ECTS)](https://certificates.mooc.fi/validate/8qipld6ww2k) — 2026
   > Fundamentals of artificial intelligence, machine learning, neural networks, probability, and AI applications.
 
-- **Anthropic / Claude Academy** | [AI Fluency — Framework & Foundations Badge](https://academy.claude.com/verify/b93f28f5116cff76cc2f7051a489684e) — 2026
+- **Anthropic / Claude Academy** | AI Fluency — Framework & Foundations Badge — 2026
   > Effective AI collaboration, prompt engineering, context management, and AI workflows.
+
+- **Anthropic / Claude Academy** | [Claude 101](https://academy.claude.com/verify/b93f28f5116cff76cc2f7051a489684e) — 2026
+  > Writing clear prompts, providing context, and refining Claude’s responses.
+
+- **Anthropic / Claude Academy** | [Claude Code 101](https://academy.claude.com/verify/98929e14a704d7fc993e7e8ea6bed9e9) — 2026
+  > Using Claude Code to explore a codebase, plan changes, and review edits.
+
+- **BEEGEEK / Stepik** | [Generation Python — Python for Beginners](https://stepik.org/cert/3399955) — 2026 · **100% with distinction**
+  > Python fundamentals, including conditionals, loops, strings, lists, list comprehensions, and functions.
 
 - **Google** | AI Essentials — In progress
 
@@ -112,7 +121,7 @@ I'm open to technology partnerships, product collaboration, and meaningful proje
 - **Personal website:** [vinnikova.pages.dev](https://vinnikova.pages.dev/)
 - **Buyer Desk AI:** [buyerdesk.ru](https://buyerdesk.ru/)
 - **Telegram:** [@vinnikova_ai](https://t.me/vinnikova_ai)
-- **Email:** [vinnikova@buyerdesk.ru](mailto:vinnikova@buyerdesk.ru)
+- **Email:** [evg.must88@gmail.com](mailto:evg.must88@gmail.com)
 
 ---
 
